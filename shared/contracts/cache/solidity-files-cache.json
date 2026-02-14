@@ -1,0 +1,159 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/ajiteshsharma/Downloads/Hackathon copy/shared/contracts/contracts/AccessControl.sol": {
+      "lastModificationDate": 1771000850858,
+      "contentHash": "62ba7d840a54d514259b0d427e88cbaf",
+      "sourceName": "contracts/AccessControl.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "AccessControl"
+      ]
+    },
+    "/Users/ajiteshsharma/Downloads/Hackathon copy/shared/contracts/contracts/VideoRegistry.sol": {
+      "lastModificationDate": 1771000889139,
+      "contentHash": "4cd9ce192fb72d39c743f6df240a4749",
+      "sourceName": "contracts/VideoRegistry.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./AccessControl.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "VideoRegistry"
+      ]
+    },
+    "/Users/ajiteshsharma/Downloads/Hackathon copy/shared/contracts/contracts/TrackingLedger.sol": {
+      "lastModificationDate": 1771000941108,
+      "contentHash": "a49acaad5066d0548504715ab2bc08f3",
+      "sourceName": "contracts/TrackingLedger.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./AccessControl.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "TrackingLedger"
+      ]
+    },
+    "/Users/ajiteshsharma/Downloads/Hackathon copy/shared/contracts/contracts/AlertManager.sol": {
+      "lastModificationDate": 1771000994115,
+      "contentHash": "8bbae170390162c89ca708f093074855",
+      "sourceName": "contracts/AlertManager.sol",
+      "solcConfig": {
+        "version": "0.8.20",
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [
+        "./AccessControl.sol"
+      ],
+      "versionPragmas": [
+        "^0.8.20"
+      ],
+      "artifacts": [
+        "AlertManager"
+      ]
+    }
+  }
+}
